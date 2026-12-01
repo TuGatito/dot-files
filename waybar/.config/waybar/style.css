@@ -72,6 +72,7 @@ window#waybar {
 #cpu,
 #memory,
 #pulseaudio,
+#bluetooth,
 #network,
 #tray,
 #custom-notification,
@@ -83,6 +84,7 @@ window#waybar {
 #cpu { color: @color2; }
 #memory { color: @color3; }
 #pulseaudio { color: @color4; }
+#bluetooth { color: @color5; }
 #network { color: @color6; }
 #custom-notification { color: @color5; font-size: 15px; }
 #custom-power { color: @color1; font-size: 15px; padding-right: 4px; }

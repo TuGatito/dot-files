@@ -19,6 +19,7 @@
     "cpu",
     "memory",
     "pulseaudio",
+    "bluetooth",
     "network",
     "tray",
     "custom/notification",
@@ -84,6 +85,21 @@
     },
     "on-click": "pamixer -t",
     "on-click-right": "pavucontrol"
+  },
+
+  "bluetooth": {
+    "format": "",
+    "format-on": " On",
+    "format-off": "󰂲 Off",
+    "format-disabled": "󰂲",
+    "format-connected": " {device_alias}",
+    "format-connected-battery": " {device_alias} {device_battery_percentage}%",
+    "tooltip-format": "{controller_alias}\n{num_connections} conectados",
+    "tooltip-format-connected": "{controller_alias}\n{num_connections} conectados\n\n{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+    "tooltip-format-enumerate-connected-battery": "{device_alias}\t{device_battery_percentage}%",
+    "on-click": "kitty -e bluetoothctl",
+    "on-click-right": "bluetoothctl show | grep -q 'Powered: yes' && bluetoothctl power off || bluetoothctl power on"
   },
 
   "network": {

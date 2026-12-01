@@ -4,6 +4,9 @@ Todos los cambios notables en este repositorio de dotfiles se documentarán en e
 
 ## [Unreleased]
 
+### Mejora - Módulo de Bluetooth en Waybar
+- Añadido módulo `bluetooth` en `waybar/.config/waybar/config.jsonc` y `style.css` junto al módulo de redes (clic izquierdo abre `bluetoothctl` en Kitty, clic derecho activa/desactiva Bluetooth).
+
 ### Fix - Migración a `awww` (sucesor de `swww`)
 - Actualizados `AGENTS.md`, `autostart.lua` y `~/.local/bin/set-wallpaper` para usar `awww-daemon` y `awww img` con transiciones animadas y auto-arranque del daemon si no está activo.
 
