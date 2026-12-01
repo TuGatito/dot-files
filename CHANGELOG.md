@@ -4,6 +4,11 @@ Todos los cambios notables en este repositorio de dotfiles se documentarán en e
 
 ## [Unreleased]
 
+### Fix - Migración a Hyprland 0.57.2 (`hyprland.lua`)
+- Migrada la configuración de Hyprland de `.conf` a **Lua nativo (`hyprland.lua` + `lua/*.lua`)**, requerido por **Hyprland 0.57.2** en Fedora 45.
+- Añadido el template `colors-hyprland.lua` en `wallust` para generar `~/.cache/wallust/colors-hyprland.lua`.
+- Restauración automática del último wallpaper al iniciar Hyprland desde `autostart.lua`.
+
 ### Fase 6 - Wallust, Kitty, TUIs, Pywalfox y Scripts de Wallpaper
 - Configurado `wallust.toml` y sus templates en `wallust/.config/wallust/templates/` para generar paletas en `~/.cache/wallust/` (Hyprland, Waybar, Rofi, Kitty, Btop, Cava, Starship) y `~/.cache/wal/colors.json` para **Pywalfox**.
 - Configurado **Kitty** (`kitty.conf`) con `Maple Mono NF`, `cursor_trail`, padding, opacidad `0.90` e inclusión de colores de Wallust.
