@@ -4,6 +4,9 @@ Todos los cambios notables en este repositorio de dotfiles se documentarán en e
 
 ## [Unreleased]
 
+### Ajuste - Posición de monitores
+- Intercambiadas las posiciones de los 2 monitores en `monitors.lua`: `DP-2` en `0x0` (izquierda) y `DP-1` en `1920x0` (derecha) a `1920x1080@60`. Confirmada distribución de teclado `latam` (Latinoamérica/México).
+
 ### Mejora - Módulo de Bluetooth en Waybar
 - Añadido módulo `bluetooth` en `waybar/.config/waybar/config.jsonc` y `style.css` junto al módulo de redes (clic izquierdo abre `bluetoothctl` en Kitty, clic derecho activa/desactiva Bluetooth).
 
