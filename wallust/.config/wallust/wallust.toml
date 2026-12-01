@@ -1,0 +1,18 @@
+# ==============================================================================
+# Wallust - Generador de paletas dinámicas desde el wallpaper (Fase 6)
+# ==============================================================================
+
+backend = "resized"
+color_space = "lab"
+palette = "dark16"
+check_contrast = true
+
+[templates]
+hyprland = { template = "colors-hyprland.conf", target = "~/.cache/wallust/colors-hyprland.conf" }
+waybar = { template = "colors-waybar.css", target = "~/.cache/wallust/colors-waybar.css" }
+rofi = { template = "colors-rofi.rasi", target = "~/.cache/wallust/colors-rofi.rasi" }
+kitty = { template = "colors-kitty.conf", target = "~/.cache/wallust/colors-kitty.conf" }
+btop = { template = "colors-btop.theme", target = "~/.cache/wallust/colors-btop.theme" }
+cava = { template = "colors-cava", target = "~/.cache/wallust/colors-cava" }
+starship = { template = "starship.toml", target = "~/.cache/wallust/starship.toml" }
+pywalfox = { template = "colors.json", target = "~/.cache/wal/colors.json" }

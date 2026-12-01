@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+# ==============================================================================
+# set-wallpaper - Cambia wallpaper con swww + wallust + recarga en vivo
+# ==============================================================================
+
+set -e
+
+IMG="$1"
+if [[ -z "$IMG" || ! -f "$IMG" ]]; then
+    echo "Uso: set-wallpaper <ruta-de-imagen>"
+    exit 1
+fi
+
+mkdir -p "$HOME/.cache/wallust" "$HOME/.cache/wal"
+echo "$IMG" > "$HOME/.cache/wallust/current_wallpaper"
+
+# 1. Transición animada con swww en ambos monitores
+swww img "$IMG" \
+    --transition-type grow \
+    --transition-pos 0.5,0.5 \
+    --transition-duration 1.2 \
+    --transition-fps 60
+
+# 2. Extraer paleta y generar templates
+wallust run "$IMG"
+
+# 3. Actualizar sección [color] de cava si existe el template generado
+if [[ -f "$HOME/.cache/wallust/colors-cava" && -f "$HOME/.config/cava/config" ]]; then
+    sed -i '/^\[color\]/,$d' "$HOME/.config/cava/config"
+    cat "$HOME/.cache/wallust/colors-cava" >> "$HOME/.config/cava/config"
+    pkill -USR1 cava 2>/dev/null || true
+fi
+
+# 4. Recargar componentes en caliente
+hyprctl reload >/dev/null 2>&1 || true
+pkill -SIGUSR1 kitty 2>/dev/null || true
+pkill -SIGUSR2 waybar 2>/dev/null || true
+swaync-client --reload-css >/dev/null 2>&1 || true
+
+if command -v pywalfox >/dev/null 2>&1; then
+    pywalfox update >/dev/null 2>&1 || true
+fi
+
+notify-send -a "Wallust" "Tema actualizado" "$(basename "$IMG")" 2>/dev/null || true

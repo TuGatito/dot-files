@@ -4,6 +4,12 @@ Todos los cambios notables en este repositorio de dotfiles se documentarán en e
 
 ## [Unreleased]
 
+### Fase 6 - Wallust, Kitty, TUIs, Pywalfox y Scripts de Wallpaper
+- Configurado `wallust.toml` y sus templates en `wallust/.config/wallust/templates/` para generar paletas en `~/.cache/wallust/` (Hyprland, Waybar, Rofi, Kitty, Btop, Cava, Starship) y `~/.cache/wal/colors.json` para **Pywalfox**.
+- Configurado **Kitty** (`kitty.conf`) con `Maple Mono NF`, `cursor_trail`, padding, opacidad `0.90` e inclusión de colores de Wallust.
+- Configuradas las apps TUI: **Btop** (`btop.conf`), **Cava** (`config`) y **Starship** (`starship.toml`).
+- Creados los scripts `~/.local/bin/set-wallpaper` y `~/.local/bin/wallpaper-picker` para cambiar de fondo con `swww` + `wallust` y recargar todo en vivo.
+
 ### Fase 5 - Barra, Dock inteligente, SwayNC, Rofi y Lockscreen
 - Configurada **Waybar** (`config.jsonc` y `style.css`) con diseño de píldoras flotantes en la parte superior y colores dinámicos desde `~/.cache/wallust/colors-waybar.css`.
 - Configurado **nwg-dock-hyprland** (`style.css`) junto al script `~/.local/bin/toggle-dock` para auto-hide en el borde inferior o activación manual con `SUPER + A`.

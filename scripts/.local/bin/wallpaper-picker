@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# ==============================================================================
+# wallpaper-picker - Selector de wallpapers con Rofi + set-wallpaper
+# ==============================================================================
+
+WALL_DIR="$HOME/Imágenes/Wallpapers"
+if [[ ! -d "$WALL_DIR" ]]; then
+    WALL_DIR="$HOME/Pictures/Wallpapers"
+fi
+
+if [[ ! -d "$WALL_DIR" ]]; then
+    mkdir -p "$HOME/Pictures/Wallpapers"
+    notify-send -a "Wallpaper" "Carpeta creada" "Coloca tus wallpapers en ~/Pictures/Wallpapers" 2>/dev/null || true
+    exit 0
+fi
+
+SELECTED=$(find "$WALL_DIR" -maxdepth 2 -type f \( -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.png" -o -iname "*.webp" \) | sort | rofi -dmenu -i -p "Wallpaper")
+
+if [[ -n "$SELECTED" ]]; then
+    "$HOME/.local/bin/set-wallpaper" "$SELECTED"
+fi

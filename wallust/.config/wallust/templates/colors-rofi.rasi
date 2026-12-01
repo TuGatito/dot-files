@@ -1,0 +1,10 @@
+* {
+    background: {{background}}E6;
+    foreground: {{foreground}};
+    normal-background: {{background}}00;
+    normal-foreground: {{foreground}};
+    alternate-normal-background: {{color0}}B3;
+    alternate-normal-foreground: {{foreground}};
+    selected-normal-background: {{color4}};
+    selected-normal-foreground: {{background}};
+}

@@ -1,0 +1,16 @@
+# ==============================================================================
+# Starship - Prompt por defecto (en fish puedes usar STARSHIP_CONFIG=~/.cache/wallust/starship.toml)
+# ==============================================================================
+
+add_newline = false
+format = "$directory$git_branch$git_status$character"
+
+[directory]
+truncation_length = 3
+
+[git_branch]
+symbol = " "
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"
