@@ -4,6 +4,11 @@ Todos los cambios notables en este repositorio de dotfiles se documentarán en e
 
 ## [Unreleased]
 
+### Mejora - Cursor con respiración en Kitty y reloj de 12 horas
+- Actualizado `kitty.conf` con `font_size 13.5`, `font_features MapleMono-NF +liga +calt`, cursor `block` con respiración (`cursor_blink_interval 0.6 ease-in-out`), `cursor_trail 3`, `repaint_delay 10`, `sync_to_monitor yes` y `background_opacity 0.92`.
+- Añadido `cursor_text_color` dinámico al template `colors-kitty.conf` de `wallust`.
+- Cambiado el formato del reloj a **12 horas** (`%I:%M %p`) en Waybar y Hyprlock.
+
 ### Ajuste - Posición de monitores
 - Intercambiadas las posiciones de los 2 monitores en `monitors.lua`: `DP-2` en `0x0` (izquierda) y `DP-1` en `1920x0` (derecha) a `1920x1080@60`. Confirmada distribución de teclado `latam` (Latinoamérica/México).
 
