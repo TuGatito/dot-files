@@ -4,6 +4,11 @@ Todos los cambios notables en este repositorio de dotfiles se documentarán en e
 
 ## [Unreleased]
 
+### Fase 5 - Barra, Dock inteligente, SwayNC, Rofi y Lockscreen
+- Configurada **Waybar** (`config.jsonc` y `style.css`) con diseño de píldoras flotantes en la parte superior y colores dinámicos desde `~/.cache/wallust/colors-waybar.css`.
+- Configurado **nwg-dock-hyprland** (`style.css`) junto al script `~/.local/bin/toggle-dock` para auto-hide en el borde inferior o activación manual con `SUPER + A`.
+- Configurados **SwayNC** (notificaciones y panel lateral), **Rofi** (`config.rasi` + `theme.rasi`), **Hyprlock** y **Hypridle** adaptados a `Maple Mono NF` y `wallust`.
+
 ### Fase 4 - Core de Hyprland (Nvidia + 2 Monitores + Animaciones + Juegos)
 - Creado `hypr/.config/hypr/hyprland.conf` modular enlazando `env.conf`, `monitors.conf`, `appearance.conf`, `animations.conf`, `rules.conf`, `keybinds.conf` y `autostart.conf`.
 - Configuradas variables de entorno para Nvidia RTX A2000 sobre Wayland y XWayland (`env.conf`).

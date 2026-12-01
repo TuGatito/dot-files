@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# ==============================================================================
+# Dock inferior inteligente (auto-hide al borde inferior o toggle con SUPER + A)
+# ==============================================================================
+
+DOCK_CMD="nwg-dock-hyprland -d -i 36 -w 5 -mb 10 -ml 10 -mr 10 -x -c 'rofi -show drun'"
+
+if [[ "$1" == "--start" ]]; then
+    pkill -x nwg-dock-hyprland 2>/dev/null || true
+    eval "$DOCK_CMD" &
+    exit 0
+fi
+
+if pgrep -x nwg-dock-hyprland >/dev/null; then
+    pkill -SIGRTMIN+1 nwg-dock-hyprland
+else
+    eval "$DOCK_CMD" &
+fi
