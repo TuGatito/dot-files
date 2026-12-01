@@ -9,5 +9,5 @@
 - Terminal: Kitty con Maple Mono NF, cursor con trail.
 - Estructura del repo: módulos compatibles con GNU Stow (`stow -t ~ <modulo>`).
 - Antes de cambiar archivos principales de Hyprland (`hyprland.conf`), haz backup `.bak` si ya existen en el sistema.
-- Cada cambio debe poder probarse con `hyprctl reload` o cambiando wallpaper (`swww` + `wallust`).
+- Cada cambio debe poder probarse con `hyprctl reload` o cambiando wallpaper (`awww` + `wallust`).
 - No instales cosas fuera de este repositorio (`~/Documentos/GitHub/dot-files`) sin preguntar.

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# set-wallpaper - Cambia wallpaper con swww + wallust + recarga en vivo
+# set-wallpaper - Cambia wallpaper con awww + wallust + recarga en vivo
 # ==============================================================================
 
 set -e
@@ -14,8 +14,14 @@ fi
 mkdir -p "$HOME/.cache/wallust" "$HOME/.cache/wal"
 echo "$IMG" > "$HOME/.cache/wallust/current_wallpaper"
 
-# 1. Transición animada con swww en ambos monitores
-swww img "$IMG" \
+# Asegurar que awww-daemon esté corriendo
+if ! pgrep -x awww-daemon >/dev/null 2>&1; then
+    awww-daemon >/dev/null 2>&1 &
+    sleep 0.4
+fi
+
+# 1. Transición animada con awww en ambos monitores
+awww img "$IMG" \
     --transition-type grow \
     --transition-pos 0.5,0.5 \
     --transition-duration 1.2 \

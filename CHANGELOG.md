@@ -4,6 +4,9 @@ Todos los cambios notables en este repositorio de dotfiles se documentarán en e
 
 ## [Unreleased]
 
+### Fix - Migración a `awww` (sucesor de `swww`)
+- Actualizados `AGENTS.md`, `autostart.lua` y `~/.local/bin/set-wallpaper` para usar `awww-daemon` y `awww img` con transiciones animadas y auto-arranque del daemon si no está activo.
+
 ### Fix - Migración a Hyprland 0.57.2 (`hyprland.lua`)
 - Migrada la configuración de Hyprland de `.conf` a **Lua nativo (`hyprland.lua` + `lua/*.lua`)**, requerido por **Hyprland 0.57.2** en Fedora 45.
 - Eliminada la clave obsoleta `dwindle.pseudotile` en `appearance.lua` para compatibilidad limpia con Hyprland 0.57.2 (`hyprctl configerrors` vacío).
