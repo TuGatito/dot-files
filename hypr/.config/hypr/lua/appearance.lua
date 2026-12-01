@@ -54,7 +54,6 @@ hl.config({
     },
 
     dwindle = {
-        pseudotile     = true,
         preserve_split = true,
         smart_split    = false,
     },
