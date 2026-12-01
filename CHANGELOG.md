@@ -4,6 +4,12 @@ Todos los cambios notables en este repositorio de dotfiles se documentarán en e
 
 ## [Unreleased]
 
+### Fase 4 - Core de Hyprland (Nvidia + 2 Monitores + Animaciones + Juegos)
+- Creado `hypr/.config/hypr/hyprland.conf` modular enlazando `env.conf`, `monitors.conf`, `appearance.conf`, `animations.conf`, `rules.conf`, `keybinds.conf` y `autostart.conf`.
+- Configuradas variables de entorno para Nvidia RTX A2000 sobre Wayland y XWayland (`env.conf`).
+- Configuradas curvas `bezier` suaves estilo *cozy*, bordes redondeados, sombras y *blur* leyendo colores de `~/.cache/wallust/colors-hyprland.conf`.
+- Añadidas reglas `windowrulev2` para mantener flotantes, sin bordes, sin blur y sin animaciones a **Albion Online**, **Wakfu**, **Metin2** y juegos de **Steam**.
+
 ### Fase 3 - Atajos de teclado de Hyprland
 - Creado `hypr/.config/hypr/keybinds.conf` con navegación por flechas (`SUPER + Flechas`), `SUPER + Space` para Rofi, `SUPER + L` para Hyprlock, controles de dock (`SUPER + A`), SwayNC (`SUPER + N`), selector de wallpaper (`SUPER + W`), portapapeles (`SUPER + C`), capturas (`SUPER + Shift + S`) y teclas multimedia.
 
