@@ -7,6 +7,7 @@ Todos los cambios notables en este repositorio de dotfiles se documentarán en e
 ### Fix - Migración a Hyprland 0.57.2 (`hyprland.lua`)
 - Migrada la configuración de Hyprland de `.conf` a **Lua nativo (`hyprland.lua` + `lua/*.lua`)**, requerido por **Hyprland 0.57.2** en Fedora 45.
 - Eliminada la clave obsoleta `dwindle.pseudotile` en `appearance.lua` para compatibilidad limpia con Hyprland 0.57.2 (`hyprctl configerrors` vacío).
+- Corregido inicio de `swaync` en `autostart.lua` usando `systemctl --user restart swaync.service` para evitar conflicto de doble instancia con systemd.
 - Añadido el template `colors-hyprland.lua` en `wallust` para generar `~/.cache/wallust/colors-hyprland.lua`.
 - Restauración automática del último wallpaper al iniciar Hyprland desde `autostart.lua`.
 
